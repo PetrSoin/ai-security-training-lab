@@ -12,4 +12,5 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY owasp/ ./owasp/
 
 # Default command
+USER non-root
 CMD ["bash"]
